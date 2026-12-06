@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tubeflow
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      # Optional: uncomment after adding cookies.txt under Environment > Secret Files
+      # - key: COOKIES_FILE
+      #   value: /etc/secrets/cookies.txt
